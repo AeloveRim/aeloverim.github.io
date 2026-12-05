@@ -124,8 +124,8 @@ This is a full listing of the perks available to characters in the list :
 
 | Perk  | Skill | Description |
 | ------------- | ------------- | ------------- |
-| Block Mastery | Block 20 | Block 10% more damage with a shield. Recover 10 Stamina after every successful weapon parry (but not shield blocks). |
-| * Block Mastery | Block 40 | Block 20% more damage with a shield. Recover 20 Stamina after every successful weapon parry (but not shield blocks). |
+| Block Mastery | Block 20 | Block 10% more damage. Recover 10 Stamina after every successful weapon parry (but not blocks). Grants the "Toggle Weapon Block" power. |
+| * Block Mastery | Block 40 | Block 20% more damage. Recover 20 Stamina after every successful weapon parry (but not blocks). Grants the "Toggle Weapon Block" power. |
 | Timed Block | Block 20 | Assume a defensive position for 1 second after raising your shield or weapon, blocking 30% more damage and staggering attackers in melee range. (If you do not block an attack during this time, you cannot attempt another Timed Block for 2 seconds.) |
 | * Timed Block | Block 50 | Assume a defensive position for 1 second after raising your shield or weapon, blocking 30% more damage and staggering attackers in melee range. (If you do not block an attack during this time, you cannot attempt another Timed Block for 1 second.) |
 | Poke the Dragon | Block 30 | After a successful Timed Block within 8 feet, you may retaliate with increased strength, increasing your attack damage and critical strike damage against the attacker by 25% for 5 seconds. |
@@ -134,9 +134,9 @@ This is a full listing of the perks available to characters in the list :
 | * Apocalypse Proof | Block 70 | Perform a Timed Block to mitigate incoming fire, frost and shock spells and effects, reducing their damage to zero. |
 | Power Bash | Block 40 | Able to do a power bash by holding down Attack while blocking. |
 | Unwavering Defense | Block 40 | Blocking an attack damages the attacker's Stamina by 15 points. |
-| Quick Reflexes | Block 40 | Time slows down if you are blocking during an enemy's power attack. |
+| Quick Reflexes | Block 40 | Time slows down if you are blocking during an enemy's power attack. Also grants the Defensive Reflexes power which slows down time at will but costs 10 stamina per second and reduces your offensive and spellcasting capabilities. |
 | Torch Bash | Block 40 | Bashing with a torch deals ten times as much fire damage and causes living opponents to flee in panic. |
-| Whirlwind Shield | Block 40 | Power attack or Bash to create a whirlwind, reducing strike and arrow damage by 40% and negating spells for 2s. Getting hit within the first 0.4s will stagger the attacker. |
+| Whirlwind Shield | Block 40 | Create a whirlwind by Bashing anytime or Power Attacking within 1s of releasing a block, reducing strike and arrow damage by 70% and negating spells for 2s. Getting hit within the first 0.4s will stagger the attacker. |
 | * Whirlwind Shield | Block 70 | Power attack or Bash to create a whirlwind, reducing strike and arrow damage by 80% and negating spells for 2s. Getting hit within the first 0.4s will stagger the attacker. |
 | Dominion | Block 50 | Take 25% less attack damage from any direction when blocking in combat. |
 | Skull Rattler | Block 50 | Bashing deals 3% more damage per point of Stamina. |
@@ -280,10 +280,10 @@ This is a full listing of the perks available to characters in the list :
 | Flame of Magnus | Enchanting 50 | While casting or concentrating on a staff or spell in your left hand, you may attack with your right hand, dealing 50% more damage and critical damage. |
 | Scroll Hunter | Enchanting 50 | 10% chance to find a random scroll on the corpses of people you kill. |
 | Might and Magic | Enchanting 60 | You are adept at weaving blade and magic. Spells cast with your left hand are 10% more effective if you are wielding a weapon in your right hand. Attacks with a weapon in your right hand deal 10% more damage if you are holding a spell in your left hand. |
-| Regalia | Enchanting 60 | New enchantments placed upon robes, circlets, hoods, necklaces and power glyphs are 30% stronger. |
+| Regalia | Enchanting 60 | New enchantments placed upon head slot clothing, body slot clothing and on circlets, necklaces and power glyphs are 30% stronger. |
 | Soul Enchanter | Enchanting 60 | New enchantments placed on weapons have 1000 extra charge. |
 | Power Echoes | Enchanting 70 | Spellscribe activates twice before going on cooldown. |
-| Attunement | Enchanting 70 | All enchantments on equipped weapons and armor are 10% more powerful and last 10% longer. |
+| Attunement | Enchanting 70 | All enchantments on equipped weapons, armor and clothing are 10% more powerful and last 10% longer. |
 | Charge Tap | Enchanting 70 | Grants the "Charge Tap" power. At will, drains a quarter of your current weapon charge to restore Health by 15% of the amount drained and Magicka and Stamina by 25% of the amount drained. (If you have two enchanted weapons equipped, the drain is split.) |
 | Mana Shield | Enchanting 70 | Take 25% less damage from attacks if you have a staff equipped and no shield. |
 | Twin Enchantment | Enchanting 80 | Can place two enchantments upon the same item. |
