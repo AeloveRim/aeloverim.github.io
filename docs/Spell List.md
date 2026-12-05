@@ -245,6 +245,7 @@ Tahrovin Grit uses Mysticism, Apocalypse, Arcane, Abyss, and various other custo
 | Spell | Skill | Description |
 | ------------- | ------------- | ------------- |
 | Arcane Mist | Novice Destruction | Deals (mag) magic damage to health and twice as much to magicka per second. Damage to health is tripled against enemies without magicka. |
+| Cauterize | Novice Destruction | Deal 20 damage per second to caster, ignoring resistance. Once concentration ends, caster heals twice the damage previously dealt over 10 seconds. Requires both hands. |
 | Crackle | Novice Destruction | Does (mag) damage to Health and Magicka. A static cloud follows the target, dealing up to (mag) damage. |
 | Flames | Novice Destruction | Deals (mag) Fire damage per second. Targets on fire take extra damage over time. |
 | Frostbite | Novice Destruction | Deals (mag) Frost damage per second to Health and Stamina. |
@@ -269,6 +270,7 @@ Tahrovin Grit uses Mysticism, Apocalypse, Arcane, Abyss, and various other custo
 | Inferno | Apprentice Destruction | Attunes the caster to fire, equipping the Ember Bolt spell for up to (dur) seconds. It deals (mag) fire damage. |
 | Lightning Bolt | Apprentice Destruction | Deals (mag) Shock damage to Health and Magicka. |
 | Lightning Rune | Apprentice Destruction | Creates a rune that explodes when enemies approach, dealing (mag) Shock damage to Health and Magicka. |
+| Purifying Flame | Apprentice Destruction | Deal <mag> damage to the caster, ignoring resistance. Caster then gains <mag/2> health per second for <dur> seconds. This healing does not stack with itself or other sources. |
 | Rift Bolt | Apprentice Destruction | Deals (mag) shock damage to Health and half of that to Magicka and teleports the target backwards. |
 | Shadow Bolt | Apprentice Destruction | Deals (mag) magic damage per second for 5 seconds and reduces 10% magic resistance. |
 | Shadow Rune | Apprentice Destruction | Creates a rune that explodes when enemies approach, dealing (mag) magic damage per second for 5 seconds and reduces 10% magic resistance |
@@ -554,7 +556,7 @@ Tahrovin Grit uses Mysticism, Apocalypse, Arcane, Abyss, and various other custo
 | Grand Ward | Expert Restoration | Negates up to (mag) points of spell damage. |
 | Healing Blossom | Expert Restoration | Activates (dur) seconds after casting and lasts (dur) seconds. The blossom heals the caster (mag) points per second. |
 | Mutagen | Expert Restoration | Restores (mag) Health per second for (dur) seconds. |
-| Nature's Balance | Expert Restoration | Swaps the Health percentages of the caster and a living target. |
+| Nature's Balance | Expert Restoration | Sets both the caster's Health percentage and a living target's to the average of the two. |
 | Radiant Sunlight Rune | Expert Restoration | Creates a rune that explodes when enemies approach, dealing (mag) damage to the undead. Targets on fire take extra damage over time. |
 | Reflective Light | Expert Restoration | Deals (mag) damage to the undead. Targets on fire take extra damage over time. |
 | Repel Undead | Expert Restoration | Undead up to level (mag) in a large area are turned for (dur) seconds. |
