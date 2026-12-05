@@ -36,7 +36,7 @@ nav_order: 10
 - Removed Section 40 - Block and Parry Settings since the ability to block with weapons is now given by Block Mastery instead
 - Reworked the first level of Whirlwind Shield
 - Whirlwind Shield now requires Deflect Arrows
-- Quick Reflexes now also grants the Defensive Reflexes power which slows time at will but costs stamina and reduces your offense.
+- Quick Reflexes now also grants the Defensive Reflexes power which slows time at will but costs stamina and reduces your offense
 - Removed the ability to slow projectiles through the pseudo-physical weapon parry mod
 - Reduced the Stamina on Parry effect of the Warrior stone
 - All damaging non-anti-undead restoration spells now cost 25% more magicka
@@ -48,7 +48,7 @@ nav_order: 10
 - You can now start Ostim scenes with NPCs incapacitated through VRSex abilities
 - Sera the trainer can now sell items (at a large discount) after you've trained with her
 - Fixed the optional skimpy armor distributor spawning invisible armor in solstheim
-- You can now assign potion lists through the gesture assignment power.
+- You can now assign potion lists through the gesture assignment power
 
 ## Tahrovin Grit V2.12
 - Replaced some Enhancer ENB files with stock ENB files to make it work again
