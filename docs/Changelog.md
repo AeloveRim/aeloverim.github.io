@@ -48,7 +48,7 @@ nav_order: 10
 - You can now start Ostim scenes with NPCs incapacitated through VRSex abilities
 - Sera the trainer can now sell items (at a large discount) after you've trained with her
 - Fixed the optional skimpy armor distributor spawning invisible armor in solstheim
-- You can now assign potion lists through the gesture assignment power. The potions will appear in your hand if your palm is upwards, or be dropped.
+- You can now assign potion lists through the gesture assignment power.
 
 ## Tahrovin Grit V2.12
 - Replaced some Enhancer ENB files with stock ENB files to make it work again
