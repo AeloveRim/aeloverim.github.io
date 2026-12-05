@@ -5,6 +5,51 @@ nav_order: 10
 ---
 
 # Changelog
+## Tahrovin Grit V2.20
+- Added Warden of the Coast to the main profiles
+- Added Warden of the coast fixes
+- Added Warden of the coast tweaks
+- Added Crafting Categories for Skyui VR
+- Added a VR-compatible version of Dialogue Ducker
+- Added a tweaked version of BakaFactory's Ostim Animation Pack
+- Added Female Moan Voicesets For Ostim Standalone
+- Added FDE Ralof to the Extra Quests profile
+- Added Dual Wield Block VR - State Fix and Perk Toggle
+- Added Civil War Overhaul to the Extra Quests profile
+- Added The Pigeon's Nest to the Extra Quests profile
+- Added Civil War Questline Fixed AF to the Extra Quests profile
+- Added Blood of the Nord to the Extra Quests profile
+- Added Skyrim Performance Solution to optional mods
+- Added Faster Objects to optional mods
+- Added Creature Motion to optional mods
+- Added Skyrim Souls VR to optionals
+- Updated Ostim to v7.5.2a
+- Updated PPA to v0.40
+- Removed Smart Talk
+- Removed The Second Great War from the Extra Quests profile
+- Removed Rydin Animations SLAL
+- Removed SLAL M2M Animations SE
+- Removed Dual Wield Block VR
+- Removed VR FPS Stabilizer - Occlusion FPS Boost from optionals
+- Rephrased Regalia and Attunement Enchanting perks to make their effects more clear
+- Block Mastery 1 now also grants the Toggle Weapon Block power
+- Removed Section 40 - Block and Parry Settings since the ability to block with weapons is now given by Block Mastery instead
+- Reworked the first level of Whirlwind Shield
+- Whirlwind Shield now requires Deflect Arrows
+- Quick Reflexes now also grants the Defensive Reflexes power which slows time at will but costs stamina and reduces your offense.
+- Removed the ability to slow projectiles through the pseudo-physical weapon parry mod
+- Reduced the Stamina on Parry effect of the Warrior stone
+- All damaging non-anti-undead restoration spells now cost 25% more magicka
+- Nature's balance restoration spell now sets both the caster's Health percentage and a living target's to the average of the two
+- New destruction spells : Cauterize and Purifying flames
+- Added some restrictions to teleport spells
+- VRSex trauma now adds extra fatigue
+- The defeat system now uses Ostim when defeated by humanoids
+- You can now start Ostim scenes with NPCs incapacitated through VRSex abilities
+- Sera the trainer can now sell items (at a large discount) after you've trained with her
+- Fixed the optional skimpy armor distributor spawning invisible armor in solstheim
+- You can now assign potion lists through the gesture assignment power. The potions will appear in your hand if your palm is upwards, or be dropped.
+
 ## Tahrovin Grit V2.12
 - Replaced some Enhancer ENB files with stock ENB files to make it work again
 - Removed Planck VR Stability Patch
