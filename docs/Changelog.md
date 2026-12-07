@@ -5,6 +5,13 @@ nav_order: 10
 ---
 
 # Changelog
+## Tahrovin Grit V2.21
+- Fixed the broken main profile in v2.2.0
+- Updated the Rot Below in Extra Quests to v1.1.9
+- Fixed the description of the purifying flame spell
+- Fixed cloak texture on the scanty imperial clothing
+- Updated Creature Motion to 1.6.2
+- 
 ## Tahrovin Grit V2.20
 - Added Warden of the Coast to the main profiles
 - Added Warden of the coast fixes
