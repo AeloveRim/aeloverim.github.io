@@ -11,7 +11,7 @@ nav_order: 10
 - Fixed the description of the purifying flame spell
 - Fixed cloak texture on the scanty imperial clothing
 - Updated Creature Motion to 1.6.2
-- 
+
 ## Tahrovin Grit V2.20
 - Added Warden of the Coast to the main profiles
 - Added Warden of the coast fixes
