@@ -176,11 +176,6 @@ Before starting, you can make choices in the Optional sections of the list, colo
 - Skyrim Performance Solution / Faster Objects : These mods improve performance. I have not really seen a downside so far, but they'll stay in optionals until I've played with them more.
 - Creature Motion : Allows some creatures to climb on walls and others to fly.
 
-### Block and parry settings
-Pick only one of the options given.
-- Vanilla blocking will let you block by placing your weapon and/or shield at a certain angle. This can also be annoying if you block without meaning to, since it will slow you down and stop your stamina regeneration.
-- Pseudo-physical parrying will parry by intercepting the enemy's weapon, and block with shields by pressing the trigger (and having the shield not too far from the enemy's weapon).
-
 ### Body presets
 Pick only one of the options given.
 - Limited body presets will limit most NPCs to a handful of slightly more grounded body presets, but specific NPCs will still have presets with more impressive proportions assigned. So while some random guard won't be walking around with the biggest pair in skyrim, you might just find that at the temple of dibella.
